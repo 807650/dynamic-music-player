@@ -1,0 +1,125 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+body {
+    background-color: antiquewhite;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    font-family: 'Ubuntu', sans-serif;
+    background-color: black;
+    height: 1cm;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    color: white;
+}
+
+nav ul li {
+    padding: 0px 12px;
+    ;
+
+}
+
+.Logo img {
+    width: 44px;
+}
+
+.Logo {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: large;
+}
+
+.container {
+    height: 510px;
+    background-color: black;
+    color: white;
+    font-family: "varela round", sans-serif;
+    /* display: flex; */
+    width: 70%;
+    margin: 9px auto;
+    border-radius: 10px;
+    background-image: url(container\ bg\ 2.jfif);
+    /* filter: contrast(100%); */
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.songlistcontainer {
+    margin: 42px 0px;
+}
+
+.songlist {
+    padding: 30px;
+}
+
+.bottom {
+    position: sticky;
+    background-color: black;
+    color: white;
+    height: 2cm;
+    bottom: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.icons {
+    margin: 8px 0px;
+}
+
+.icons i {
+    font-size: larger;
+    cursor: pointer;
+}
+
+#MyProgressBar {
+    width: 80vw;
+    cursor: pointer;
+}
+
+.songItem {
+    height: 44px;
+    display: flex;
+    background-color: white;
+    width: 50%;
+    color: black;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 1rem;
+    margin-top: 9px;
+}
+
+.songItem img {
+    width: 40px;
+    border-radius: 25px;
+}
+
+.timestamp i {
+    cursor: pointer;
+}
+
+.songinfo {
+    position: absolute;
+    left: 10vw;
+    top: 1.8rem;
+}
+ .songinfo img{
+    opacity: 0;
+    transition: opacity  1s ease-in-out ;
+ } 
+ 
+ 
+ /*
